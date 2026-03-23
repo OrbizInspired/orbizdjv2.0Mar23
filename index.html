@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neighborhood Pulse - Local Deals & Connections</title>
+    <meta name="description" content="Connect with local merchants and discover amazing deals in your neighborhood.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-location-dot pulse-icon"></i>
+                Neighborhood<span>Pulse</span>
+            </a>
+            <div class="nav-links">
+                <a href="#discover">Discover Deals</a>
+                <a href="#merchants">For Merchants</a>
+                <a href="#hub">Knowledge Hub</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#register-user" class="btn btn-outline">Sign In</a>
+                <a href="#register-merchant" class="btn btn-primary">Join as Merchant</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <div class="mobile-menu-content">
+            <button class="close-menu-btn" id="close-menu-btn" aria-label="Close menu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <a href="#discover" class="mobile-link">Discover Deals</a>
+            <a href="#merchants" class="mobile-link">For Merchants</a>
+            <a href="#hub" class="mobile-link">Knowledge Hub</a>
+            <a href="#faq" class="mobile-link">FAQ</a>
+            <div class="mobile-actions">
+                <a href="#register-user" class="btn btn-outline w-full">Sign In</a>
+                <a href="#register-merchant" class="btn btn-primary w-full mt-4">Join as Merchant</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content fade-in-up">
+                <span class="badge">Hyper-local Ecosystem</span>
+                <h1 class="hero-title">Experience Your Neighborhood <span class="gradient-text">Like Never Before</span>
+                </h1>
+                <p class="hero-subtitle">The smartest way to connect with local businesses. Merchants post exclusive
+                    flash deals, you discover them instantly.</p>
+                <div class="hero-buttons">
+                    <a href="#discover" class="btn btn-primary btn-lg">Explore Deals <i
+                            class="fa-solid fa-arrow-right"></i></a>
+                    <a href="#register-merchant" class="btn btn-outline btn-lg">I'm a Merchant</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value counter" data-target="500">0</span><span class="stat-plus">+</span>
+                        <span class="stat-label">Local Merchants</span>
+                    </div>
+                    <div class="stat-item">
+                        <div class="live-dot-container"><span class="live-dot"></span> <span class="stat-value counter"
+                                data-target="124">0</span></div>
+                        <span class="stat-label">Live Flash Deals</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-value counter" data-target="10">0</span><span class="stat-plus">k+</span>
+                        <span class="stat-label">Active Neighbors</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual fade-in-left">
+                <div class="glass-card main-showcase-card">
+                    <div class="card-header">
+                        <div class="merch-info">
+                            <div class="merch-avatar"
+                                style="background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&q=80&w=150');">
+                            </div>
+                            <div>
+                                <h4>Sharma Ji's Chai Point</h4>
+                                <p><i class="fa-solid fa-location-arrow"></i> 300 meters away</p>
+                            </div>
+                        </div>
+                        <div class="trust-badge"><i class="fa-solid fa-check-circle"></i> Verified</div>
+                    </div>
+                    <div class="card-body">
+                        <h2>50% Off Morning Kulhad Chai</h2>
+                        <p>Start your day right with a half-price artisanal tea. Valid for the next 2 hours only!</p>
+                        <div class="deal-meta">
+                            <span class="tag"><i class="fa-solid fa-mug-hot"></i> Cafe</span>
+                            <span class="shelf-life expiring"><i class="fa-solid fa-stopwatch"></i> Ends in 45m</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <div class="price-container">
+                            <span class="old-price">₹40</span>
+                            <span class="new-price">₹20</span>
+                        </div>
+                        <button class="btn btn-primary btn-sm">Claim Deal</button>
+                    </div>
+                </div>
+
+                <!-- Floating elements for visual flair -->
+                <div class="floating-badge badge-1">
+                    <i class="fa-solid fa-bell text-yellow"></i>
+                    <span>New deal nearby!</span>
+                </div>
+                <div class="floating-badge badge-2">
+                    <i class="fa-solid fa-percent text-green"></i>
+                    <span>Flash sale started</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Discoverability Engine (Users View Deals) -->
+    <section class="section discover" id="discover">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Discover <span class="highlight">Smart Deals</span></h2>
+                <p class="section-desc">Browse real-time exclusive offers from businesses right around your corner.
+                    Filter by what you need right now.</p>
+            </div>
+
+            <div class="filter-container reveal">
+                <button class="filter-btn active" data-filter="all">All Deals</button>
+                <button class="filter-btn" data-filter="food"><i class="fa-solid fa-utensils"></i> Food &
+                    Dining</button>
+                <button class="filter-btn" data-filter="retail"><i class="fa-solid fa-bag-shopping"></i> Retail</button>
+                <button class="filter-btn" data-filter="service"><i class="fa-solid fa-scissors"></i> Services</button>
+                <button class="filter-btn" data-filter="flash"><i class="fa-solid fa-bolt text-yellow"></i> Flash
+                    Sales</button>
+            </div>
+
+            <div class="deals-grid" id="deals-grid">
+                <!-- Deals will be populated by JS -->
+            </div>
+
+            <div class="text-center mt-12 view-all-container reveal">
+                <button class="btn btn-outline" id="load-more-btn">Load More Neighborhood Deals</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Merchant Features Section -->
+    <section class="section merchants bg-light" id="merchants">
+        <div class="container container-split">
+            <div class="merchants-visual reveal-left">
+                <div class="dashboard-mockup glass-panel">
+                    <div class="mockup-header">
+                        <div class="dots"><span></span><span></span><span></span></div>
+                        <div class="title">Merchant Dashboard</div>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="stats-row">
+                            <div class="stat-box">
+                                <span class="label">Views Today</span>
+                                <span class="val">1,248</span>
+                                <span class="trend up"><i class="fa-solid fa-arrow-up"></i> 12%</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="label">Deals Claimed</span>
+                                <span class="val">84</span>
+                                <span class="trend up"><i class="fa-solid fa-arrow-up"></i> 5%</span>
+                            </div>
+                        </div>
+                        <div class="action-box">
+                            <div class="flex-between">
+                                <h3>Create New Flash Deal</h3>
+                                <button class="btn-tiny"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                            <div class="form-mockup">
+                                <div class="line w-70"></div>
+                                <div class="line w-40"></div>
+                                <div class="line w-90"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="merchants-content reveal-right">
+                <span class="badge badge-primary">For Local Businesses</span>
+                <h2 class="section-title">Grow Your Business With <span class="gradient-text">Hyper-Local
+                        Marketing</span></h2>
+                <p class="section-desc">Stop competing with global giants. Target the people who live within walking
+                    distance of your storefront.</p>
+
+                <ul class="feature-list">
+                    <li>
+                        <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <div class="feature-text">
+                            <h4>Instant Flash Sales</h4>
+                            <p>Clear out inventory or fill quiet hours by pushing real-time deals directly to neighbor's
+                                phones.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <div class="feature-text">
+                            <h4>Verified Trust Badges</h4>
+                            <p>Build community trust with verified merchant status, showing you are a genuine local
+                                pillar.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="feature-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div class="feature-text">
+                            <h4>Seamless Communication</h4>
+                            <p>Chat directly with customers via WhatsApp to handle inquiries and customize orders
+                                instantly.</p>
+                        </div>
+                    </li>
+                </ul>
+                <div class="mt-8">
+                    <a href="#register-merchant" class="btn btn-primary">Start Posting Deals Today</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Knowledge Hub (Video & Blog) -->
+    <section class="section hub" id="hub">
+        <div class="container">
+            <div class="section-header text-center reveal">
+                <span class="badge badge-secondary">Stay Updated</span>
+                <h2 class="section-title">The <span class="highlight">Knowledge</span> Hub</h2>
+                <p class="section-desc">Tips, success stories, and guides for both merchants and neighbors.</p>
+            </div>
+
+            <div class="hub-grid">
+                <!-- Video Highlight -->
+                <div class="hub-main-video glass-card reveal-up">
+                    <div class="video-thumbnail"
+                        style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=800');">
+                        <button class="play-btn"><i class="fa-solid fa-play"></i></button>
+                        <span class="duration">12:45</span>
+                    </div>
+                    <div class="video-info">
+                        <h3>How "Gupta Electronics" Increased Walk-ins by 300%</h3>
+                        <p>Watch this local bookstore's journey with Neighborhood Pulse's Flash Deals.</p>
+                        <a href="#" class="read-more">Watch Full Story <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog Highlights -->
+                <div class="blog-list reveal-up" style="transition-delay: 0.2s;">
+                    <div class="blog-item">
+                        <div class="blog-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=400');">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">Mar 02, 2026</span>
+                            <h4><a href="#">5 Ways to Save on Weekly Groceries Locally</a></h4>
+                            <p>Support local farmers and grocers while saving money.</p>
+                        </div>
+                    </div>
+                    <div class="blog-item">
+                        <div class="blog-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1521590832167-7bfcbaa6362d?auto=format&fit=crop&q=80&w=400');">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">Feb 28, 2026</span>
+                            <h4><a href="#">Optimizing Your "Shelf-Life" Alerts</a></h4>
+                            <p>A merchant's guide to the perfect timing for service industry flash sales.</p>
+                        </div>
+                    </div>
+                    <div class="blog-item">
+                        <div class="blog-img"
+                            style="background-image: url('https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&q=80&w=400');">
+                        </div>
+                        <div class="blog-content">
+                            <span class="blog-date">Feb 15, 2026</span>
+                            <h4><a href="#">The Importance of Hyper-Local Economies</a></h4>
+                            <p>Why spending within a 2-mile radius changes everything.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12 view-all-container reveal">
+                <a href="#" class="btn btn-outline">View All Articles & Videos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq bg-light" id="faq">
+        <div class="container max-w-md">
+            <div class="section-header text-center reveal">
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                <p class="section-desc">Got questions? We've got answers to help you get started with the Pulse.</p>
+
+                <div class="faq-tabs mt-8">
+                    <button class="faq-tab active" data-target="faq-users">For Users</button>
+                    <button class="faq-tab" data-target="faq-merchants">For Merchants</button>
+                </div>
+            </div>
+
+            <div class="faq-container reveal-up" id="faq-wrapper">
+                <!-- FAQs inserted by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration / Call to Action -->
+    <section class="section registration" id="register">
+        <div class="container wrapper-cta reveal-up">
+            <div class="cta-box glass-panel text-center">
+                <h2>Ready to Transform Your Neighborhood?</h2>
+                <p>Join the fastest growing hyper-local network today.</p>
+                <div class="cta-buttons">
+                    <a href="#register-merchant" class="btn btn-primary btn-lg">Register as Merchant</a>
+                    <a href="#register-user" class="btn btn-light btn-lg">Download User App</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & Newsletter -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <i class="fa-solid fa-location-dot pulse-icon"></i>
+                        Neighborhood<span>Pulse</span>
+                    </a>
+                    <p>Connecting local businesses with the community through smart, hyper-local marketing.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#discover">Deals</a></li>
+                        <li><a href="#merchants">Merchants</a></li>
+                        <li><a href="#hub">Knowledge Hub</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Merchant Agreement</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h3>Subscribe to Newsletter</h3>
+                    <p>Get the best weekly deals right in your inbox. No spam, just savings.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="Email address" required>
+                        <button type="submit" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                    <div class="form-feedback" id="form-feedback"></div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Neighborhood Pulse. All rights reserved.</p>
+                <div class="language-selector">
+                    <i class="fa-solid fa-globe"></i>
+                    <select>
+                        <option value="en">English</option>
+                        <option value="hi">हिंदी (Hindi)</option>
+                        <option value="ta">தமிழ் (Tamil)</option>
+                        <option value="mr">मराठी (Marathi)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
